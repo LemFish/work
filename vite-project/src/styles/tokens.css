@@ -1,0 +1,28 @@
+:root {
+  /* 适老：全局字号偏大 */
+  --el-font-size-base: 18px;
+  --el-border-radius-base: 12px;
+
+  /* 适老：更大的点击区域（对按钮/输入框更友好） */
+  /* Element Plus 组件会读 size=large，你在页面里用 large 即可；
+     这里主要是你自己的按钮/input 的兜底。 */
+  --tap-min: 48px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", Arial;
+}
+
+a {
+  color: #2563eb;
+}
+
+button,
+input {
+  min-height: var(--tap-min);
+}
